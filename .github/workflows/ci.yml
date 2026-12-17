@@ -28,10 +28,3 @@ jobs:
       - name: Run Tests
         run: |
           pytest
-
-git init
-git add .
-git commit -m "Add GitHub Actions CI pipeline"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/task-tracker-api.git
-git push -u origin main
